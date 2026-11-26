@@ -12,10 +12,16 @@ namespace Core.Entities
         [JsonPropertyName("nombreProducto")]
         public string? NombreProducto { get; set; }
 
-        [JsonPropertyName ("precio")]
-        public float Precio { get; set; }
+        [JsonPropertyName("idUnidadDeMedida")]
+        public int IdUnidadDeMedida { get; set; }
 
         [JsonPropertyName ("activo")]
         public bool Activo { get; set; }
+
+        [JsonPropertyName("fechaRegistro")]
+        public DateTime FechaRegistro { get; set; }
+
+        [JsonPropertyName("presentacion")]
+        public decimal? Presentacion { get; set; }
     }
 }

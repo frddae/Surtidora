@@ -11,7 +11,7 @@ namespace Core.UseCases
         {
             _productoRepository = productoRepository;
         }
-        public List<MostrarLoteProducto> Execute()
+        public List<LoteProducto> Execute()
         {
             return _productoRepository.ObtenerLoteProductos();
         }

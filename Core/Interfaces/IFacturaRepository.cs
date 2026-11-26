@@ -4,6 +4,6 @@ namespace Core.Interfaces
 {
     public interface IFacturaRepository
     {
-        List<Factura> ObtenerFacturas();
+        List<Factura> ObtenerFacturas(DateTime? fechaInicio = null, DateTime? fechaFin = null);
     }
 }

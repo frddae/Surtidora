@@ -20,15 +20,21 @@ namespace Infrastructure.Extensions
             services.AddScoped<CrearClienteUseCase>();
             services.AddScoped<CrearProductoUseCase>();
             services.AddScoped<EditarClienteUseCase>();
+            services.AddScoped<EditarLoteUseCase>();
             services.AddScoped<EliminarClienteUseCase>();
             services.AddScoped<ObtenerClientesUseCase>();
             services.AddScoped<ObtenerProductosUseCase>();
             services.AddScoped<ObtenerProductoActivossUseCase>();
+            services.AddScoped<EditarProductoUseCase>();
+            services.AddScoped<EliminarProductoUseCase>();
+            services.AddScoped<EliminarLoteUseCase>();
             services.AddScoped<ObtenerFacturasUseCase>();
             services.AddScoped<ObtenerProveedoresUseCase>();
             services.AddScoped<ObtenerProveedoresActivosUseCase>();
             services.AddScoped<InsertarLoteUseCase>();
             services.AddScoped<ObtenerLoteProductosUseCase>();
+            services.AddScoped<InsertarUnidadDeMedidaUseCase>();
+            services.AddScoped<ObtenerUnidadesDeMedidaUseCase>();
 
             return services;
         }

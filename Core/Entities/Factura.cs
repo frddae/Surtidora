@@ -10,11 +10,11 @@ namespace Core.Entities
         
         [JsonPropertyName("ClienteId")]
         public int ClienteId { get; set; }
-        [JsonPropertyName ("FechaFactura")]
-        public DateTime FechaFactura { get; set; }
+        [JsonPropertyName ("Fecha")]
+        public DateTime Fecha { get; set; }
 
         [JsonPropertyName("Monto")]
-        public int Monto { get; set; }
+        public Decimal Monto { get; set; }
 
         [JsonPropertyName ("comentario")]
         [StringLength (50, ErrorMessage = "comentario no puede exeder 50 caracteres")]

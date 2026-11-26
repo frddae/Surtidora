@@ -1,20 +1,48 @@
-﻿using System.Text.Json.Serialization;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
 
 namespace Core.Entities
 {
     public class LoteProducto
     {
-        [JsonPropertyName("ProductoId")]
+        [JsonPropertyName("loteId")]
+        public int LoteId { get; set; }
+
+        [JsonPropertyName("fechaRecepcion")]
+        public DateTime FechaRecepcion { get; set; }
+
+        [JsonPropertyName("productoId")]
         public int ProductoId { get; set; }
 
-        [JsonPropertyName("CodigoLote")]
+        [JsonPropertyName("codigoLote")]
         public string? CodigoLote { get; set; }
 
-        [JsonPropertyName("FechaVencimiento")]
+        [JsonPropertyName("fechaVencimiento")]
         public DateTime FechaVencimiento { get; set; }
 
-        [JsonPropertyName("CantidadInicial")]
+        [JsonPropertyName("cantidadInicial")]
         public int CantidadInicial { get; set; }
+
+        [JsonPropertyName("estado")]
+        public bool Estado { get; set; }
+
+        [JsonPropertyName("stockActual")]
+        public int StockActual { get; set; }
+
+        [JsonPropertyName("producto")]
+        public string? Producto { get; set; }
+   
+        [JsonPropertyName("proveedorId")]
+        public int ProveedorId { get; set; }
+
+        [JsonPropertyName("presentacion")]
+        public string? Presentacion { get; set; }
+
+        [JsonPropertyName("precioUnitario")]
+        public decimal? PrecioUnitario { get; set; }
+
+        [JsonPropertyName("proveedor")]
+        public string? Proveedor { get; set; }
 
     }
 }
